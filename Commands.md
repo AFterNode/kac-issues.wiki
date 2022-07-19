@@ -29,6 +29,8 @@ May cause bugs and errors, you can post issues of this command
 
 ** "admin" and "groups" configuratoin of Base.MiraiMC must be configured, and MiraiMC module must be enabled **
 
+To use these commands, you must install and configure the [MiraiMC](https://github.com/DreamVoid/MiraiMC)
+
 ### #kac analyse
 
 Same as "/kac analyse"
