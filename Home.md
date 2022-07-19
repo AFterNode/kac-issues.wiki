@@ -7,6 +7,7 @@ Download at **[HERE](https://nullforums.net/resources/kiteanticheat-lite.2937/)*
 ### Plugin Supports
 
 - **[MiraiMC](https://github.com/DreamVoid/MiraiMC/)** by DreamVoid
+
 Features: QQ commands, QQ(Group) AntiAD
 
 ### Features
