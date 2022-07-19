@@ -1,0 +1,21 @@
+# KiteAntiCheat Wiki
+
+### How to use
+
+Download at **[HERE](https://nullforums.net/resources/kiteanticheat-lite.2937/)**, and edit the configuration file at **plugins/KiteAntiCheatLite/config.yml**
+
+### Plugin Supports
+
+- **[MiraiMC](https://github.com/DreamVoid/MiraiMC/)** by DreamVoid
+Features: QQ commands, QQ(Group) AntiAD
+
+### Features
+**Base**: AntiCheat Protection, Ban Broadcast, Blacklist, MiraiMC Supports
+
+**Combat Detections**: Reach
+
+**Movement Detections**: Fly
+
+**Packet Scanner**: [KiteGC](https://github.com/AFterNode/KiteGC), [LiquidBounce Legacy](https://github.com/CCBlueX/LiquidBounce/tree/legacy), [Minecraft Console Client](https://github.com/MCCTeam/Minecraft-Console-Client), [Noteless](https://余志文.icu)
+
+**Player Detections**: AntiAD, AutoClicker, [Baritone](https://github.com/cabaletta/baritone)
