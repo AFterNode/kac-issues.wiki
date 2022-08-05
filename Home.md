@@ -17,6 +17,6 @@ Features: QQ commands, QQ(Group) AntiAD
 
 **Movement Detections**: Fly
 
-**Packet Scanner**: [KiteGC(AFterNode)](https://github.com/AFterNode/KiteGC), [LiquidBounce Legacy(CCBlueX)](https://github.com/CCBlueX/LiquidBounce/tree/legacy), [Minecraft Console Client(MCCTeam)](https://github.com/MCCTeam/Minecraft-Console-Client), [Noteless(Dimples#1337)](https://余志文.icu), NobleFull(欣然)
+**Packet Scanner**: [KiteGC(AFterNode)](https://github.com/AFterNode/KiteGC), [LiquidBounce Legacy(CCBlueX)](https://github.com/CCBlueX/LiquidBounce/tree/legacy), [Minecraft Console Client(MCCTeam)](https://github.com/MCCTeam/Minecraft-Console-Client), [Noteless(Dimples#1337)](https://余志文.icu), **Partly**NobleFull(欣然)
 
 **Player Detections**: AntiAD, AutoClicker, [Baritone(cabaletta)](https://github.com/cabaletta/baritone)
